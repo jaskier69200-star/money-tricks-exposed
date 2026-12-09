@@ -348,7 +348,8 @@
       "lang": "en",
       "topic": "doctors-in-ads",
       "title": "Doctors in ads",
-      "when": "2026-12-09T16:44:00"
+      "when": "2026-12-09T16:44:00",
+      "checked": true
     },
     {
       "id": "6b19762ed246fd023637e95f",
