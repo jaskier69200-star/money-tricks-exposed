@@ -351,7 +351,8 @@
       "lang": "en",
       "topic": "decoy-dishes",
       "title": "Decoy dishes",
-      "when": "2026-12-10T18:47:00"
+      "when": "2026-12-10T18:47:00",
+      "checked": true
     },
     {
       "id": "6b1ae1ba0606d2e11d9dd29e",
