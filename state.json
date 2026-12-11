@@ -354,7 +354,8 @@
       "lang": "en",
       "topic": "annual-plans",
       "title": "Annual plans",
-      "when": "2026-12-11T20:12:00"
+      "when": "2026-12-11T20:12:00",
+      "checked": true
     },
     {
       "id": "6b1c481b075e466ea92f6353",
