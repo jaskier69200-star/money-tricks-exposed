@@ -8,6 +8,9 @@ on:
   schedule:
     - cron: "37 2 * * *"   # 02:37 UTC = 03:37 Paris in winter, 04:37 in summer: early, because GitHub often starts 30-60 min late
     - cron: "57 4 * * *"   # backup in case GitHub skipped the first one; it skips slots already sent today
+  push:   # the nightly Claude task changes this file: GitHub starts at once (its own clock ran 14 h late in Dec 2026)
+    branches: [main]
+    paths: [".github/trigger/daily.txt"]
   workflow_dispatch:       # "Run workflow" button for tests
     inputs:
       mode:
