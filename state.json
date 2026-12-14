@@ -371,7 +371,8 @@
       "lang": "en",
       "topic": "fake-reviews",
       "title": "Fake reviews",
-      "when": "2026-12-14T21:42:00"
+      "when": "2026-12-14T21:42:00",
+      "checked": true
     },
     {
       "id": "6b2027cbdcbc5d289d024183",
