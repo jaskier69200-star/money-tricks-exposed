@@ -363,7 +363,8 @@
       "lang": "en",
       "topic": "the-first-loyalty-stamps",
       "title": "The first loyalty stamps",
-      "when": "2026-12-14T18:35:00"
+      "when": "2026-12-14T18:35:00",
+      "checked": true
     },
     {
       "id": "6b20266d43021659670c32ab",
