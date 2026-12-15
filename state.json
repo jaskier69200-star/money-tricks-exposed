@@ -366,14 +366,16 @@
       "lang": "en",
       "topic": "hidden-city-tickets",
       "title": "Hidden city tickets",
-      "when": "2026-12-15T17:25:00"
+      "when": "2026-12-15T17:25:00",
+      "checked": true
     },
     {
       "id": "6b20a504a7e2fbd498cd032f",
       "lang": "en",
       "topic": "credit-limit-increases",
       "title": "Credit limit increases",
-      "when": "2026-12-15T21:42:00"
+      "when": "2026-12-15T21:42:00",
+      "checked": true
     },
     {
       "id": "6b20a75fa990c28d799c7381",
