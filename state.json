@@ -361,7 +361,8 @@
       "lang": "en",
       "topic": "airline-miles-lose-value",
       "title": "Airline miles lose value",
-      "when": "2026-12-16T01:28:00"
+      "when": "2026-12-16T01:28:00",
+      "checked": true
     },
     {
       "id": "6b21e32401026d5b4fee8e1a",
