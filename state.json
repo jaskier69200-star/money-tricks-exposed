@@ -378,14 +378,16 @@
       "lang": "en",
       "topic": "the-fresh-start-effect",
       "title": "The fresh start effect",
-      "when": "2026-12-17T17:30:00"
+      "when": "2026-12-17T17:30:00",
+      "checked": true
     },
     {
       "id": "6b23483c66ddd7814c02ba6f",
       "lang": "en",
       "topic": "gym-memberships-nobody-uses",
       "title": "Gym memberships nobody uses",
-      "when": "2026-12-17T21:09:00"
+      "when": "2026-12-17T21:09:00",
+      "checked": true
     }
   ],
   "recent_clips": [
